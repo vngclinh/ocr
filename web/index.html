@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OCR Lab · DPI 300</title><link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="row"><strong class="brand">OCR <span>LAB</span></strong>
+      <select id="dataset" aria-label="Bộ dữ liệu"></select>
+      <select id="run" aria-label="Lần chạy"><option value="">Chỉ ground truth</option></select>
+      <button id="refresh">↻ Làm mới kết quả</button><span id="global" class="muted"></span>
+    </div>
+    <div class="row toolbar">
+      <input id="wordSearch" type="search" placeholder="Tìm từ trên trang…" aria-label="Tìm từ">
+      <label><input id="gt" type="checkbox" checked> GT từ</label>
+      <label><input id="gtLines" type="checkbox"> GT dòng (ghép)</label>
+      <label><input id="predLines" type="checkbox" checked> OCR dòng/vùng</label>
+      <label><input id="predWords" type="checkbox"> OCR từ</label>
+      <label><input id="showBoxes" type="checkbox" checked> Hiện khung</label>
+      <label><input id="suspect" type="checkbox"> Chỉ suspect/check</label>
+      <label>Zoom <input id="zoom" type="range" min="30" max="250" value="100"><span id="zoomValue">100%</span></label>
+    </div>
+    <div id="legend" class="row"></div>
+  </header>
+  <div id="error" role="alert" hidden></div>
+  <main>
+    <aside class="sidebar">
+      <div class="searches"><input id="pageSearch" type="search" placeholder="Tìm tài liệu / tên trang…" aria-label="Tìm trang">
+        <select id="pageFilter" aria-label="Lọc trang"><option value="all">Tất cả trang</option><option value="missing">Thiếu ảnh</option><option value="empty">GT rỗng</option><option value="check">Có check/suspect</option><option value="processed">Đã chạy OCR</option><option value="errors">Lỗi / từ bỏ sót</option></select>
+        <span id="listStats" class="muted"></span>
+      </div>
+      <div id="pages"></div>
+      <div class="nav"><button id="prev">← Trước</button><span id="position"></span><button id="next">Sau →</button></div>
+    </aside>
+    <section id="stage">
+      <div id="pageHeader"><strong id="pageTitle">Chọn bộ dữ liệu</strong><span id="pageMeta" class="muted"></span></div>
+      <div id="notice" hidden></div>
+      <div id="scroll"><div id="frame" hidden><img id="image" alt="Ảnh trang sạch"><svg id="overlay" xmlns="http://www.w3.org/2000/svg"></svg></div></div>
+    </section>
+    <aside class="details">
+      <h2>Trang hiện tại</h2><div id="metrics" class="muted">Chưa chọn trang.</div>
+      <h2>Box đang chọn</h2><div id="info" class="muted">Rê chuột để xem từ; bấm để ghim thông tin. Esc để bỏ chọn.</div>
+      <h2>Nội dung</h2><select id="transcriptMode" aria-label="Nguồn nội dung"><option value="gt">Ground truth</option><option value="ocr">OCR</option></select>
+      <pre id="transcript"></pre>
+      <p class="footnote">Ảnh PNG render từ PDF, tọa độ pixel gốc trên-trái. GT dòng ghép theo block/line. Box từ OCR được suy ra từ nhận dạng.</p>
+    </aside>
+  </main>
+  <div id="tip" hidden></div>
+</body>
+</html>

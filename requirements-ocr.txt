@@ -1,0 +1,4 @@
+-r requirements.txt
+# Only needed for --mode ocr (detection + recognition + word boxes).
+paddleocr==3.8.0
+paddlex[ocr-core]==3.8.0

@@ -1,0 +1,1319 @@
+{
+  "dpi": 300,
+  "coord_origin": "top-left",
+  "annotation_engine": "SYNTHETIC_DEMO",
+  "pages": [
+    {
+      "image": "demo_invoice_p0001.png",
+      "source_pdf": "/synthetic/demo.pdf",
+      "page": 1,
+      "rotation": 0,
+      "dpi": 300,
+      "width_px": 1000,
+      "height_px": 1400,
+      "width_pt": 240,
+      "height_pt": 336,
+      "words": [
+        {
+          "text": "DỮ",
+          "bbox_px": [
+            80.0,
+            100.0,
+            121.0,
+            124.0
+          ],
+          "bbox_pt": [
+            19.2,
+            24.0,
+            29.04,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 0,
+          "order": 0,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "LIỆU",
+          "bbox_px": [
+            128.0,
+            102.0,
+            185.0,
+            128.0
+          ],
+          "bbox_pt": [
+            30.72,
+            24.48,
+            44.4,
+            30.72
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 1,
+          "order": 1,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "DEMO",
+          "bbox_px": [
+            192.0,
+            105.0,
+            270.0,
+            124.0
+          ],
+          "bbox_pt": [
+            46.08,
+            25.2,
+            64.8,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 2,
+          "order": 2,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "TỔNG",
+          "bbox_px": [
+            277.0,
+            98.0,
+            352.0,
+            124.0
+          ],
+          "bbox_pt": [
+            66.48,
+            23.52,
+            84.48,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 3,
+          "order": 3,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "HỢP",
+          "bbox_px": [
+            359.0,
+            105.0,
+            417.0,
+            128.0
+          ],
+          "bbox_pt": [
+            86.16,
+            25.2,
+            100.08,
+            30.72
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 4,
+          "order": 4,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "HÓA",
+          "bbox_px": [
+            80.0,
+            181.0,
+            137.0,
+            206.0
+          ],
+          "bbox_pt": [
+            19.2,
+            43.44,
+            32.88,
+            49.44
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 1,
+          "word": 5,
+          "order": 5,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "ĐƠN",
+          "bbox_px": [
+            141.984375,
+            187.0,
+            202.984375,
+            206.0
+          ],
+          "bbox_pt": [
+            34.07625,
+            44.88,
+            48.71625,
+            49.44
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 1,
+          "word": 6,
+          "order": 6,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "BÁN",
+          "bbox_px": [
+            209.984375,
+            181.0,
+            262.984375,
+            206.0
+          ],
+          "bbox_pt": [
+            50.39625,
+            43.44,
+            63.11625,
+            49.44
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 1,
+          "word": 7,
+          "order": 7,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "HÀNG",
+          "bbox_px": [
+            269.984375,
+            181.0,
+            344.984375,
+            206.0
+          ],
+          "bbox_pt": [
+            64.79625,
+            43.44,
+            82.79625,
+            49.44
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 1,
+          "word": 8,
+          "order": 8,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Mã",
+          "bbox_px": [
+            80.0,
+            269.0,
+            116.0,
+            288.0
+          ],
+          "bbox_pt": [
+            19.2,
+            64.56,
+            27.84,
+            69.12
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 2,
+          "word": 9,
+          "order": 9,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "chứng",
+          "bbox_px": [
+            123.0,
+            269.0,
+            195.0,
+            293.0
+          ],
+          "bbox_pt": [
+            29.52,
+            64.56,
+            46.8,
+            70.32
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 2,
+          "word": 10,
+          "order": 10,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "từ:",
+          "bbox_px": [
+            202.0,
+            269.0,
+            233.0,
+            288.0
+          ],
+          "bbox_pt": [
+            48.48,
+            64.56,
+            55.92,
+            69.12
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 2,
+          "word": 11,
+          "order": 11,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "DEMO-2026-001",
+          "bbox_px": [
+            240.0,
+            269.0,
+            434.0,
+            288.0
+          ],
+          "bbox_pt": [
+            57.6,
+            64.56,
+            104.16,
+            69.12
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 2,
+          "word": 12,
+          "order": 12,
+          "suspect": true,
+          "check": [
+            "digit_seq"
+          ],
+          "merged": false
+        },
+        {
+          "text": "Ngày:",
+          "bbox_px": [
+            80.0,
+            351.0,
+            147.0,
+            375.0
+          ],
+          "bbox_pt": [
+            19.2,
+            84.24,
+            35.28,
+            90.0
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 3,
+          "word": 13,
+          "order": 13,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "17/12/2026",
+          "bbox_px": [
+            154.0,
+            351.0,
+            280.0,
+            370.0
+          ],
+          "bbox_pt": [
+            36.96,
+            84.24,
+            67.2,
+            88.8
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 3,
+          "word": 14,
+          "order": 14,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Khách",
+          "bbox_px": [
+            80.0,
+            433.0,
+            152.0,
+            452.0
+          ],
+          "bbox_pt": [
+            19.2,
+            103.92,
+            36.48,
+            108.48
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 15,
+          "order": 15,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "hàng:",
+          "bbox_px": [
+            159.0,
+            433.0,
+            222.0,
+            457.0
+          ],
+          "bbox_pt": [
+            38.16,
+            103.92,
+            53.28,
+            109.68
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 16,
+          "order": 16,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Công",
+          "bbox_px": [
+            229.0,
+            433.0,
+            290.0,
+            457.0
+          ],
+          "bbox_pt": [
+            54.96,
+            103.92,
+            69.6,
+            109.68
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 17,
+          "order": 17,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "ty",
+          "bbox_px": [
+            297.0,
+            434.0,
+            317.0,
+            457.0
+          ],
+          "bbox_pt": [
+            71.28,
+            104.16,
+            76.08,
+            109.68
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 18,
+          "order": 18,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Minh",
+          "bbox_px": [
+            324.0,
+            433.0,
+            380.0,
+            452.0
+          ],
+          "bbox_pt": [
+            77.76,
+            103.92,
+            91.2,
+            108.48
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 19,
+          "order": 19,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "An",
+          "bbox_px": [
+            386.0,
+            433.0,
+            418.0,
+            452.0
+          ],
+          "bbox_pt": [
+            92.64,
+            103.92,
+            100.32,
+            108.48
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 4,
+          "word": 20,
+          "order": 20,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Địa",
+          "bbox_px": [
+            79.0,
+            515.0,
+            119.0,
+            538.0
+          ],
+          "bbox_pt": [
+            18.96,
+            123.6,
+            28.56,
+            129.12
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 21,
+          "order": 21,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "chỉ:",
+          "bbox_px": [
+            126.0,
+            513.0,
+            166.0,
+            534.0
+          ],
+          "bbox_pt": [
+            30.24,
+            123.12,
+            39.84,
+            128.16
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 22,
+          "order": 22,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Thành",
+          "bbox_px": [
+            173.0,
+            515.0,
+            245.0,
+            534.0
+          ],
+          "bbox_pt": [
+            41.52,
+            123.6,
+            58.8,
+            128.16
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 23,
+          "order": 23,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "phố",
+          "bbox_px": [
+            252.0,
+            510.0,
+            294.0,
+            539.0
+          ],
+          "bbox_pt": [
+            60.48,
+            122.4,
+            70.56,
+            129.36
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 24,
+          "order": 24,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Hồ",
+          "bbox_px": [
+            301.0,
+            510.0,
+            334.0,
+            534.0
+          ],
+          "bbox_pt": [
+            72.24,
+            122.4,
+            80.16,
+            128.16
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 25,
+          "order": 25,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Chí",
+          "bbox_px": [
+            341.0,
+            515.0,
+            382.0,
+            534.0
+          ],
+          "bbox_pt": [
+            81.84,
+            123.6,
+            91.68,
+            128.16
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 26,
+          "order": 26,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Minh",
+          "bbox_px": [
+            388.0,
+            515.0,
+            444.0,
+            534.0
+          ],
+          "bbox_pt": [
+            93.12,
+            123.6,
+            106.56,
+            128.16
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 5,
+          "word": 27,
+          "order": 27,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Mặt",
+          "bbox_px": [
+            80.0,
+            597.0,
+            124.0,
+            620.0
+          ],
+          "bbox_pt": [
+            19.2,
+            143.28,
+            29.76,
+            148.8
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 28,
+          "order": 28,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "hàng",
+          "bbox_px": [
+            130.0,
+            597.0,
+            186.0,
+            621.0
+          ],
+          "bbox_pt": [
+            31.2,
+            143.28,
+            44.64,
+            149.04
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 29,
+          "order": 29,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Số",
+          "bbox_px": [
+            193.0,
+            592.0,
+            224.0,
+            616.0
+          ],
+          "bbox_pt": [
+            46.32,
+            142.08,
+            53.76,
+            147.84
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 30,
+          "order": 30,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "lượng",
+          "bbox_px": [
+            231.0,
+            597.0,
+            299.0,
+            621.0
+          ],
+          "bbox_pt": [
+            55.44,
+            143.28,
+            71.76,
+            149.04
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 31,
+          "order": 31,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Thành",
+          "bbox_px": [
+            306.0,
+            597.0,
+            378.0,
+            616.0
+          ],
+          "bbox_pt": [
+            73.44,
+            143.28,
+            90.72,
+            147.84
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 32,
+          "order": 32,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "tiền",
+          "bbox_px": [
+            385.0,
+            592.0,
+            426.0,
+            616.0
+          ],
+          "bbox_pt": [
+            92.4,
+            142.08,
+            102.24,
+            147.84
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 6,
+          "word": 33,
+          "order": 33,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Giấy",
+          "bbox_px": [
+            80.0,
+            674.0,
+            133.0,
+            703.0
+          ],
+          "bbox_pt": [
+            19.2,
+            161.76,
+            31.92,
+            168.72
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 7,
+          "word": 34,
+          "order": 34,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "A4",
+          "bbox_px": [
+            139.0,
+            679.0,
+            171.0,
+            698.0
+          ],
+          "bbox_pt": [
+            33.36,
+            162.96,
+            41.04,
+            167.52
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 7,
+          "word": 35,
+          "order": 35,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "100",
+          "bbox_px": [
+            178.0,
+            679.0,
+            220.0,
+            698.0
+          ],
+          "bbox_pt": [
+            42.72,
+            162.96,
+            52.8,
+            167.52
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 7,
+          "word": 36,
+          "order": 36,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "12.500.000",
+          "bbox_px": [
+            227.0,
+            679.0,
+            353.0,
+            698.0
+          ],
+          "bbox_pt": [
+            54.48,
+            162.96,
+            84.72,
+            167.52
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 7,
+          "word": 37,
+          "order": 37,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Thuế",
+          "bbox_px": [
+            80.0,
+            756.0,
+            138.0,
+            780.0
+          ],
+          "bbox_pt": [
+            19.2,
+            181.44,
+            33.12,
+            187.2
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 8,
+          "word": 38,
+          "order": 38,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "VAT:",
+          "bbox_px": [
+            145.0,
+            761.0,
+            202.0,
+            780.0
+          ],
+          "bbox_pt": [
+            34.8,
+            182.64,
+            48.48,
+            187.2
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 8,
+          "word": 39,
+          "order": 39,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "1.250.000",
+          "bbox_px": [
+            208.890625,
+            761.0,
+            320.890625,
+            780.0
+          ],
+          "bbox_pt": [
+            50.13375,
+            182.64,
+            77.01375,
+            187.2
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 8,
+          "word": 40,
+          "order": 40,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Tổng",
+          "bbox_px": [
+            80.0,
+            836.0,
+            138.0,
+            867.0
+          ],
+          "bbox_pt": [
+            19.2,
+            200.64,
+            33.12,
+            208.08
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 9,
+          "word": 41,
+          "order": 41,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "cộng:",
+          "bbox_px": [
+            145.0,
+            843.0,
+            207.0,
+            867.0
+          ],
+          "bbox_pt": [
+            34.8,
+            202.32,
+            49.68,
+            208.08
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 9,
+          "word": 42,
+          "order": 42,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "13.750.000",
+          "bbox_px": [
+            214.0,
+            843.0,
+            340.0,
+            862.0
+          ],
+          "bbox_pt": [
+            51.36,
+            202.32,
+            81.6,
+            206.88
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 9,
+          "word": 43,
+          "order": 43,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "VND",
+          "bbox_px": [
+            347.0,
+            843.0,
+            402.0,
+            862.0
+          ],
+          "bbox_pt": [
+            83.28,
+            202.32,
+            96.48,
+            206.88
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 9,
+          "word": 44,
+          "order": 44,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "Cảm",
+          "bbox_px": [
+            80.0,
+            923.0,
+            135.0,
+            944.0
+          ],
+          "bbox_pt": [
+            19.2,
+            221.52,
+            32.4,
+            226.56
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 10,
+          "word": 45,
+          "order": 45,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "ơn",
+          "bbox_px": [
+            142.0,
+            930.0,
+            173.0,
+            944.0
+          ],
+          "bbox_pt": [
+            34.08,
+            223.2,
+            41.52,
+            226.56
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 10,
+          "word": 46,
+          "order": 46,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "quý",
+          "bbox_px": [
+            180.0,
+            925.0,
+            221.0,
+            949.0
+          ],
+          "bbox_pt": [
+            43.2,
+            222.0,
+            53.04,
+            227.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 10,
+          "word": 47,
+          "order": 47,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "khách!",
+          "bbox_px": [
+            228.0,
+            925.0,
+            303.0,
+            944.0
+          ],
+          "bbox_pt": [
+            54.72,
+            222.0,
+            72.72,
+            226.56
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 10,
+          "word": 48,
+          "order": 48,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        }
+      ]
+    },
+    {
+      "image": "demo_blank_p0001.png",
+      "source_pdf": "/synthetic/demo.pdf",
+      "page": 1,
+      "rotation": 0,
+      "dpi": 300,
+      "width_px": 1000,
+      "height_px": 1400,
+      "width_pt": 240,
+      "height_pt": 336,
+      "words": []
+    },
+    {
+      "image": "demo_missing_p0001.png",
+      "source_pdf": "/synthetic/demo.pdf",
+      "page": 1,
+      "rotation": 0,
+      "dpi": 300,
+      "width_px": 1000,
+      "height_px": 1400,
+      "width_pt": 240,
+      "height_pt": 336,
+      "words": [
+        {
+          "text": "DỮ",
+          "bbox_px": [
+            80.0,
+            100.0,
+            121.0,
+            124.0
+          ],
+          "bbox_pt": [
+            19.2,
+            24.0,
+            29.04,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 0,
+          "order": 0,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "LIỆU",
+          "bbox_px": [
+            128.0,
+            102.0,
+            185.0,
+            128.0
+          ],
+          "bbox_pt": [
+            30.72,
+            24.48,
+            44.4,
+            30.72
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 1,
+          "order": 1,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "DEMO",
+          "bbox_px": [
+            192.0,
+            105.0,
+            270.0,
+            124.0
+          ],
+          "bbox_pt": [
+            46.08,
+            25.2,
+            64.8,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 2,
+          "order": 2,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        },
+        {
+          "text": "TỔNG",
+          "bbox_px": [
+            277.0,
+            98.0,
+            352.0,
+            124.0
+          ],
+          "bbox_pt": [
+            66.48,
+            23.52,
+            84.48,
+            29.76
+          ],
+          "angle": 0,
+          "raw_angle": 0,
+          "block": 0,
+          "line": 0,
+          "word": 3,
+          "order": 3,
+          "suspect": false,
+          "check": [],
+          "merged": false
+        }
+      ]
+    }
+  ]
+}

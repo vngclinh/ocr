@@ -1,0 +1,1 @@
+[{"dataset": "demo_invoice", "pages": 3, "images": 2, "words": 53, "text_check": 1, "suspect": 1, "empty_gt": ["demo_blank_p0001.png"], "missing_images": ["demo_missing_p0001.png"], "metadata": {"dpi": 300, "coord_origin": "top-left", "annotation_engine": "SYNTHETIC_DEMO"}}]

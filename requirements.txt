@@ -1,0 +1,8 @@
+# Viewer and data audit use only the Python standard library.
+numpy==2.2.6
+# Same OpenCV distribution required by PaddleX: avoid overlapping cv2 packages.
+opencv-contrib-python==4.10.0.84
+pyclipper==1.4.0
+PyYAML==6.0.2
+shapely==2.1.2
+paddlepaddle==3.3.1
